@@ -1,0 +1,8 @@
+body {background-color: #ffffff; font-family: Arial, sans-serif; line-height: 1.6;
+    background-image: url("../images/Background.jpg"); background-repeat: no-repeat; background-size: cover; }
+h1, h2 {color: #333; text-align: center; }
+h1 {text-shadow: 7px 6px 4px #302e2e }
+p {color: #000000; padding: 10px; }
+button {background-color: #007bff; color: white; padding: 10px 20px; border: none; border-radius: 5px; }
+button:hover {background-color: #0056b3; }
+img {border-radius: 20px; }
